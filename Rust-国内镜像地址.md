@@ -1,2 +1,4 @@
-`$ENV:RUSTUP_DIST_SERVER='https://mirrors.ustc.edu.cn/rust-static'`
-`$ENV:RUSTUP_UPDATE_ROOT='https://mirrors.ustc.edu.cn/rust-static/rustup'`
+```
+$ENV:RUSTUP_DIST_SERVER='https://mirrors.ustc.edu.cn/rust-static'`
+$ENV:RUSTUP_UPDATE_ROOT='https://mirrors.ustc.edu.cn/rust-static/rustup'`
+```
